@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #6e807d;
+}
+
+#card{
+    background: white;
+    padding: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+h3{
+    margin-top: 0;
+}
+
+input{
+    padding: 8px;
+    width: 140px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    padding: 12px 20px;
+    border: none;
+    background: #78ff6c;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #6cffeb;
+}
